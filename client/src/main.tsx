@@ -27,12 +27,8 @@ createRoot(document.getElementById('root')!).render(
       <AuthProvider>
         <BrowserRouter>
           <Routes>
-            {/* <Route element={<App />}/> */}
-
             <Route path='/login' element={<Login />} />
 
-            {/* Outside ProtectedRoute on purpose: this is where a scanned
-                receipt QR lands, and whoever scans it is not logged in */}
             <Route path='/recibos/:reference' element={<PublicReceipt />} />
 
             <Route element={<ProtectedRoute />}>
@@ -52,6 +48,7 @@ createRoot(document.getElementById('root')!).render(
                 <Route index element={<Payments />} />
               </Route>
             </Route>
+            <Route path='*' element={<Navigate to='/' replace />}/>
 
             {/* <Route element={<CheckLayout/>}>
                 <Route index element={<CheckNeighborDebts />} />
