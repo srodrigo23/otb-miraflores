@@ -12,7 +12,7 @@ class DebtItemDetail(BaseModel):
   model_config = ConfigDict(from_attributes=True)
 
   id: int
-  neighbor_id: int
+  # neighbor_id: int
   meter_reading_id: int | None = None
   origin: DebtOrigin
   status: DebtStatus
@@ -53,7 +53,7 @@ class DebtItemDetail(BaseModel):
 
 class NeighborDebtsResponse(BaseModel):
   """Summary of what a neighbor owes"""
-  neighbor_id: int
+  # neighbor_id: int
   neighbor_name: str
   total_debts: int
   total_amount: int  # Total owed in cents

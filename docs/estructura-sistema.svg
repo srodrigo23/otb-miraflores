@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1210 840" width="1210" height="840" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+    <style>
+      .h { font-size: 15px; font-weight: 700; fill: #0f172a; letter-spacing: .3px; }
+      .t { font-size: 15px; font-weight: 600; fill: #0f172a; }
+      .s { font-size: 12px; fill: #475569; }
+      .l { font-size: 11.5px; fill: #334155; font-style: italic; }
+      .line { stroke: #475569; stroke-width: 1.8; fill: none; }
+    </style>
+  </defs>
+
+  <rect width="1210" height="840" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="605" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Sistema de Gestión del Servicio de Agua — OTB Miraflores</text>
+  <text x="605" y="70" text-anchor="middle" class="s">Estructura general: quién lo usa, qué partes tiene y dónde se guarda la información</text>
+
+  <!-- ============ People ============ -->
+  <text x="120" y="122" text-anchor="middle" class="h">PERSONAS</text>
+
+  <g>
+    <rect x="30" y="140" width="180" height="90" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+    <circle cx="60" cy="172" r="9" fill="#6366f1"/>
+    <path d="M45,200 a15,13 0 0 1 30,0 z" fill="#6366f1"/>
+    <text x="88" y="178" class="t">Administrador</text>
+    <text x="88" y="198" class="s">Gestiona todo</text>
+    <text x="88" y="214" class="s">el sistema</text>
+  </g>
+  <g>
+    <rect x="30" y="260" width="180" height="90" rx="12" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+    <circle cx="60" cy="292" r="9" fill="#6366f1"/>
+    <path d="M45,320 a15,13 0 0 1 30,0 z" fill="#6366f1"/>
+    <text x="88" y="298" class="t">Cobrador /</text>
+    <text x="88" y="316" class="t">Lecturador</text>
+    <text x="88" y="334" class="s">Lecturas y cobros</text>
+  </g>
+  <g>
+    <rect x="30" y="420" width="180" height="90" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+    <circle cx="60" cy="452" r="9" fill="#16a34a"/>
+    <path d="M45,480 a15,13 0 0 1 30,0 z" fill="#16a34a"/>
+    <text x="88" y="458" class="t">Vecino</text>
+    <text x="88" y="478" class="s">Consulta su recibo</text>
+    <text x="88" y="494" class="s">con el código QR</text>
+  </g>
+
+  <!-- People -> app -->
+  <line x1="210" y1="185" x2="296" y2="185" class="line" marker-end="url(#arrow)"/>
+  <line x1="210" y1="305" x2="296" y2="305" class="line" marker-end="url(#arrow)"/>
+  <text x="255" y="236" text-anchor="middle" class="l">Ingresan con</text>
+  <text x="255" y="251" text-anchor="middle" class="l">usuario y</text>
+  <text x="255" y="266" text-anchor="middle" class="l">contraseña</text>
+  <line x1="210" y1="465" x2="314" y2="465" class="line" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="255" y="452" text-anchor="middle" class="l">Escanea QR</text>
+  <text x="255" y="486" text-anchor="middle" class="l">sin contraseña</text>
+
+  <!-- ============ Web application ============ -->
+  <rect x="300" y="100" width="340" height="430" rx="16" fill="#f8fafc" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="470" y="128" text-anchor="middle" class="h">APLICACIÓN WEB</text>
+  <text x="470" y="145" text-anchor="middle" class="s">Se usa desde el navegador (computadora o celular)</text>
+
+  <g>
+    <rect x="318" y="160" width="304" height="76" rx="10" fill="#e0f2fe" stroke="#0ea5e9"/>
+    <text x="336" y="190" class="t">Vecinos y medidores</text>
+    <text x="336" y="212" class="s">Registro, búsqueda, datos y medidores</text>
+  </g>
+  <g>
+    <rect x="318" y="250" width="304" height="76" rx="10" fill="#e0f2fe" stroke="#0ea5e9"/>
+    <text x="336" y="280" class="t">Mediciones y lecturas</text>
+    <text x="336" y="302" class="s">Campañas bimestrales de lectura</text>
+  </g>
+  <g>
+    <rect x="318" y="340" width="304" height="76" rx="10" fill="#e0f2fe" stroke="#0ea5e9"/>
+    <text x="336" y="370" class="t">Cobros y pagos</text>
+    <text x="336" y="392" class="s">Deudas, pagos, recibos y reportes</text>
+  </g>
+  <g>
+    <rect x="318" y="430" width="304" height="76" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-dasharray="6 4"/>
+    <text x="336" y="460" class="t">Consulta pública de recibo</text>
+    <text x="336" y="482" class="s">Abierta solo con el QR del recibo</text>
+  </g>
+
+  <!-- App <-> server -->
+  <line x1="644" y1="315" x2="716" y2="315" class="line" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="680" y="300" text-anchor="middle" class="l">Internet</text>
+  <text x="680" y="338" text-anchor="middle" class="l">seguro</text>
+
+  <!-- ============ Server ============ -->
+  <rect x="720" y="100" width="240" height="430" rx="16" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="840" y="128" text-anchor="middle" class="h">SERVIDOR</text>
+  <text x="840" y="145" text-anchor="middle" class="s">Aplica las reglas del servicio</text>
+
+  <g>
+    <rect x="736" y="160" width="208" height="76" rx="10" fill="#fef3c7" stroke="#f59e0b"/>
+    <text x="752" y="190" class="t">Control de acceso</text>
+    <text x="752" y="212" class="s">Usuarios y permisos</text>
+  </g>
+  <g>
+    <rect x="736" y="250" width="208" height="76" rx="10" fill="#fef3c7" stroke="#f59e0b"/>
+    <text x="752" y="280" class="t">Cálculo de consumo</text>
+    <text x="752" y="302" class="s">Lectura actual − anterior</text>
+  </g>
+  <g>
+    <rect x="736" y="340" width="208" height="76" rx="10" fill="#fef3c7" stroke="#f59e0b"/>
+    <text x="752" y="370" class="t">Tarifa y deudas</text>
+    <text x="752" y="392" class="s">Monto a pagar por bimestre</text>
+  </g>
+  <g>
+    <rect x="736" y="430" width="208" height="76" rx="10" fill="#fef3c7" stroke="#f59e0b"/>
+    <text x="752" y="460" class="t">Pagos y recibos</text>
+    <text x="752" y="482" class="s">N° de recibo y código QR</text>
+  </g>
+
+  <!-- Server <-> database -->
+  <line x1="964" y1="315" x2="1026" y2="315" class="line" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+
+  <!-- ============ Database ============ -->
+  <text x="1105" y="122" text-anchor="middle" class="h">BASE DE DATOS</text>
+  <g>
+    <path d="M1030,165 v320 a75,20 0 0 0 150,0 v-320" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+    <ellipse cx="1105" cy="165" rx="75" ry="20" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+    <text x="1105" y="222" text-anchor="middle" class="s">Información guardada:</text>
+    <text x="1105" y="256" text-anchor="middle" class="t">Vecinos</text>
+    <text x="1105" y="286" text-anchor="middle" class="t">Medidores</text>
+    <text x="1105" y="316" text-anchor="middle" class="t">Mediciones</text>
+    <text x="1105" y="346" text-anchor="middle" class="t">Lecturas</text>
+    <text x="1105" y="376" text-anchor="middle" class="t">Deudas</text>
+    <text x="1105" y="406" text-anchor="middle" class="t">Pagos</text>
+    <text x="1105" y="436" text-anchor="middle" class="t">Usuarios</text>
+  </g>
+
+  <!-- ============ Printed documents ============ -->
+  <line x1="470" y1="530" x2="470" y2="566" class="line" marker-end="url(#arrow)"/>
+  <rect x="300" y="570" width="660" height="104" rx="16" fill="#fdf4ff" stroke="#c026d3" stroke-width="2"/>
+  <text x="630" y="594" text-anchor="middle" class="h">DOCUMENTOS QUE GENERA (PDF para imprimir)</text>
+  <g>
+    <rect x="318" y="608" width="200" height="52" rx="8" fill="#fae8ff" stroke="#c026d3"/>
+    <text x="418" y="630" text-anchor="middle" class="t">Planilla de lecturas</text>
+    <text x="418" y="648" text-anchor="middle" class="s">Para anotar en campo</text>
+  </g>
+  <g>
+    <rect x="530" y="608" width="200" height="52" rx="8" fill="#fae8ff" stroke="#c026d3"/>
+    <text x="630" y="630" text-anchor="middle" class="t">Recibo de pago</text>
+    <text x="630" y="648" text-anchor="middle" class="s">Con código QR</text>
+  </g>
+  <g>
+    <rect x="742" y="608" width="200" height="52" rx="8" fill="#fae8ff" stroke="#c026d3"/>
+    <text x="842" y="630" text-anchor="middle" class="t">Reporte de cobros</text>
+    <text x="842" y="648" text-anchor="middle" class="s">Por fechas y responsable</text>
+  </g>
+
+  <!-- ============ Work cycle ============ -->
+  <text x="605" y="716" text-anchor="middle" class="h">CICLO DE TRABAJO DE CADA BIMESTRE</text>
+  <g>
+    <rect x="30" y="732" width="206" height="72" rx="10" fill="#ecfeff" stroke="#0891b2"/>
+    <text x="133" y="762" text-anchor="middle" class="t">1. Crear la medición</text>
+    <text x="133" y="784" text-anchor="middle" class="s">del bimestre y gestión</text>
+  </g>
+  <line x1="236" y1="768" x2="262" y2="768" class="line" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="266" y="732" width="206" height="72" rx="10" fill="#ecfeff" stroke="#0891b2"/>
+    <text x="369" y="762" text-anchor="middle" class="t">2. Leer los medidores</text>
+    <text x="369" y="784" text-anchor="middle" class="s">con la planilla impresa</text>
+  </g>
+  <line x1="472" y1="768" x2="498" y2="768" class="line" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="502" y="732" width="206" height="72" rx="10" fill="#ecfeff" stroke="#0891b2"/>
+    <text x="605" y="762" text-anchor="middle" class="t">3. Registrar lecturas</text>
+    <text x="605" y="784" text-anchor="middle" class="s">el sistema calcula la deuda</text>
+  </g>
+  <line x1="708" y1="768" x2="734" y2="768" class="line" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="738" y="732" width="206" height="72" rx="10" fill="#ecfeff" stroke="#0891b2"/>
+    <text x="841" y="762" text-anchor="middle" class="t">4. Cerrar la medición</text>
+    <text x="841" y="784" text-anchor="middle" class="s">ya no admite cambios</text>
+  </g>
+  <line x1="944" y1="768" x2="970" y2="768" class="line" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="974" y="732" width="206" height="72" rx="10" fill="#ecfeff" stroke="#0891b2"/>
+    <text x="1077" y="762" text-anchor="middle" class="t">5. Cobrar al vecino</text>
+    <text x="1077" y="784" text-anchor="middle" class="s">y entregar recibo con QR</text>
+  </g>
+</svg>

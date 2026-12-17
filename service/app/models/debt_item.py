@@ -14,7 +14,7 @@ class DebtItem(Base):
   __tablename__ = "debt_items"
 
   id = Column(Integer, primary_key=True, index=True)
-  neighbor_id = Column(Integer, ForeignKey("neighbors.id"), nullable=False)
+  # neighbor_id = Column(Integer, ForeignKey("neighbors.id"), nullable=False)
 
   # One debt per reading: the unique constraint keeps a reading from being
   # billed twice. Nullable so debts from other origins can exist later
@@ -37,7 +37,7 @@ class DebtItem(Base):
   updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)
 
   # Relationships
-  neighbor = relationship("Neighbor", back_populates="debts")
+  # neighbor = relationship("Neighbor", back_populates="debts")
   meter_reading = relationship("MeterReading", back_populates="debt_item")
   # One payment settles the whole debt, so uselist=False turns it into a single
   # object. Deleting the debt takes its payment with it

@@ -65,6 +65,6 @@ class Neighbor(Base):
   # Relaciones
   meters = relationship("NeighborMeter", back_populates="neighbor", cascade="all, delete-orphan")
   
-  debts = relationship("DebtItem", back_populates="neighbor", cascade="all, delete-orphan")
+  # debts = relationship("DebtItem", back_populates="neighbor", cascade="all, delete-orphan")
   # assistances = relationship("Assistance", back_populates="neighbor", cascade="all, delete-orphan")
   
